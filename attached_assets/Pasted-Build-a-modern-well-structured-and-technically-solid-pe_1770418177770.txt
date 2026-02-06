@@ -1,0 +1,109 @@
+Build a modern, well-structured, and technically solid personal portfolio website using React.
+
+The goal of this portfolio is to clearly demonstrate strong understanding of React fundamentals, clean architecture, and good UI/UX sense — not just a basic static site.
+
+Tech Stack:
+- React (Functional Components)
+- Hooks (useState, useEffect, useRef)
+- React Router
+- CSS Modules or Tailwind CSS
+- Framer Motion for animations
+- Clean reusable components
+- Optional: Context API (only if useful)
+
+Project Requirements:
+- Medium complexity (not beginner-level)
+- Clear, readable, and scalable folder structure
+- Separation of concerns (components, pages, data, hooks)
+- Well-named components and files
+- Reusable UI components
+- Data-driven rendering where applicable (map, props)
+
+Design Direction:
+- Artistic, calm, and modern
+- Smooth but noticeable animations
+- Motion that enhances experience, not distracts
+- Soft color palette with contrast
+- Professional but expressive
+- Portfolio should feel like a creative, thoughtful developer, not a template
+
+Folder Structure Example:
+- src/
+  - components/
+  - pages/
+  - data/
+  - hooks/
+  - assets/
+  - styles/
+  - App.jsx
+  - main.jsx
+
+Sections to include:
+
+1. Home / Hero Section
+- Animated intro (Framer Motion)
+- Name: Anas Mahmoud
+- Role: Front-End / React Developer
+- Short intro text:
+  "I build modern, responsive, and interactive web interfaces using React, focusing on clean architecture and great user experience."
+
+2. About Section
+- Explain:
+  - Strong understanding of React fundamentals
+  - Experience with real projects (courses + independent work)
+  - Focus on writing readable, maintainable code
+  - Interest in UI/UX, animations, and performance
+  - Calm, analytical, and detail-oriented mindset
+
+3. Skills Section
+Group skills clearly:
+- Core:
+  - JavaScript (ES6+)
+  - React
+  - React Router
+  - Hooks
+- Styling:
+  - CSS3
+  - Tailwind CSS
+  - Responsive Design
+- Tools:
+  - Git & GitHub
+  - Component-based architecture
+  - Clean code practices
+
+4. Projects Section
+- Projects rendered dynamically from a data file
+- Each project card includes:
+  - Title
+  - Description
+  - Tech stack
+  - Role / Focus (UI, logic, state management, etc.)
+  - Buttons: Live Demo | GitHub
+- Projects to mention:
+  - Multiple React projects from Jonas Schmedtmann’s course
+  - Real-world styled applications
+  - Independent personal projects
+  - UI-focused and logic-focused projects
+
+5. Project Details Page
+- Use React Router
+- Individual project pages
+- Images, description, challenges, and solutions
+- Shows understanding of routing and component reuse
+
+6. Contact Section
+- Simple, clean contact form (no backend required)
+- Social links: GitHub, LinkedIn
+- Friendly but professional tone
+
+7. Animations & UX
+- Page transitions using Framer Motion
+- Hover effects on cards and buttons
+- Smooth scroll behavior
+
+Extra Technical Requirements:
+- Use semantic HTML where applicable
+- Optimize re-renders
+- Avoid unnecessary state
+- Clean and readable JSX
+- Comment complex logic only when needed
